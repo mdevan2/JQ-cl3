@@ -1,0 +1,8 @@
+﻿{
+  "name": "wd-graphql",
+  "version": "0.1.0",
+  "description": "expose Workday apis through graphql",
+  "main": "index.js",
+  "scripts": {},
+  "license": "ISC"
+}
