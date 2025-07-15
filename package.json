@@ -4,5 +4,8 @@
   "description": "expose Workday apis through graphql",
   "main": "index.js",
   "scripts": {},
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.14.0"
+  }
 }
