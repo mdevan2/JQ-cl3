@@ -2,10 +2,10 @@
 
 export default function httpEndpoint({endpoint, tenant, accessToken, timeout}) {
   return axios.create({
-    baseURL: https:// + endpoint + /ccx/api/v1/ + tenant + /,
+    baseURL: https:///ccx/api/v1//,
     timeout: timeout || 1000,
     headers: {
-      'Authorization': Bearer  + accessToken
+      'Authorization': Bearer 
     }
   })
 }
