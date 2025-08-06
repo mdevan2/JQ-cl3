@@ -2,10 +2,19 @@
 import bodyParser from 'body-parser'
 import expressGraphql from 'express-graphql'
 
+import config from '../config.json'
+import httpEndpoint from './httpEndpoint'
+import schema from './schema'
+
+const endpoint = httpEndpoint(config)
+
 const app = express()
 
 app.use('/graphql', bodyParser.json(), expressGraphql({
-  schema: null,
+  schema,
+  context: {
+    endpoint
+  },
   graphiql: true
 }))
 
