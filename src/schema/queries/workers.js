@@ -5,5 +5,6 @@ import workersResolver from '../resolvers/workers'
 export default {
   type: new GraphQLList(WorkerType),
   resolve: workersResolver,
-  description: 'Fetches all Workers'
+  description: Fetches all Workers. You can limit or offset the results 
+  using the @limit and @offset directives
 }
