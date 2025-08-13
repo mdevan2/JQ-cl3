@@ -1,35 +1,29 @@
-﻿# workday-graphql
+﻿# Workday GraphQL
 
-This is an npm module wrapping some of the existing Workday APIs (REST) into graphql. 
-It also provides an HTTP server which exposes GraphiQL to make it easily explorable.
+A GraphQL wrapper for Workday REST APIs that provides a modern, type-safe interface to query Workday data.
 
-## how to get it running?
+## Features
 
-You need nodejs and npm installed. 
+- GraphQL API - Query Workday data using GraphQL instead of REST
+- GraphiQL Interface - Interactive GraphQL explorer
+- Custom Directives - Built-in @limit and @offset directives for pagination
 
-You also need a running Workday tenant, an exposed REST API on the given tenant, and
-an access token to the API. Then perform these commands in your commandline:
+## Available Queries
 
-`ash
+- worker(id: ID!) - Fetch a single worker by ID
+- workers - Fetch all workers
+- currencies - Fetch all available currencies
+
+## Installation
+
+\\\ash
 npm install
-`
+\\\
 
-You need to place the tenant information into config.json:
+Create a config.json file with your Workday tenant information.
 
-`json
-{
-  "endpoint": "<endpoint>",
-  "tenant": "<tenant>",
-  "accessToken": "<accessToken>",
-  "timeout": 10000
-}
-`
-
-Once that's done, simply hit in your terminal
-
-`ash
+\\\ash
 npm start
-`
-Now you can access and query the GraphiQL interface:
+\\\
 
-http://localhost:8080/graphql
+Access GraphiQL at http://localhost:8080/graphql
